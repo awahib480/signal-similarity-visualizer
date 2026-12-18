@@ -1,0 +1,11 @@
+metric,python_value
+MSE,0.5000000000000001
+RMSE,0.7071067811865476
+MAE,0.6365674116287159
+Pearson,0.9999999999999999
+Cosine,1.0
+SNR,0.0
+FFT_Frequency,5.0
+FFT_Magnitude,1.0
+Correlation_Lag,-10.0
+Correction_Lag,-10.0
